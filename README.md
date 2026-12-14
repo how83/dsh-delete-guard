@@ -1,4 +1,4 @@
-# dsh-delete-guard
+# dsh-delete-restrict
 
 DSH（DeepSeek Harness）权限预设「删除限制」的执行侧插件。
 
@@ -41,7 +41,7 @@ DSH 的权限预设只是「沙箱模式 + 审批策略」两个旋钮的组合�
 ## 安装
 
 ```sh
-dsh plugin --profile web add github:<your-name>/dsh-delete-guard
+dsh plugin --profile web add github:<your-name>/dsh-delete-restrict
 ```
 
 然后在 profile 的 `cordis.patch.yml` 里声明预设。注意 `config.presets` 是整表替换，要把内置三项一起写上：

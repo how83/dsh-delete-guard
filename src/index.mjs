@@ -1,5 +1,5 @@
 /**
- * dsh-delete-guard
+ * dsh-delete-restrict
  *
  * 「删除限制」权限预设（sandbox: danger-full-access + approval: ask）的执行侧。
  * 预设本身只是两个旋钮的组合，表达不了“只对删除询问”；本插件补上这一层：

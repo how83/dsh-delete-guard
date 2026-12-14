@@ -1,5 +1,5 @@
 {
-  "name": "dsh-delete-guard",
+  "name": "dsh-delete-restrict",
   "version": "0.1.0",
   "description": "「删除限制」权限预设的执行侧：除删除以外的操作不再询问，删除前请求确认。",
   "type": "module",
@@ -34,10 +34,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/how83/dsh-delete-guard.git"
+    "url": "https://github.com/how83/dsh-delete-restrict.git"
   },
-  "homepage": "https://github.com/how83/dsh-delete-guard",
+  "homepage": "https://github.com/how83/dsh-delete-restrict",
   "bugs": {
-    "url": "https://github.com/how83/dsh-delete-guard/issues"
+    "url": "https://github.com/how83/dsh-delete-restrict/issues"
   }
 }
